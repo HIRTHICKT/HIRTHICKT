@@ -1,61 +1,50 @@
-<!-- =========================================================================
-     HIRTHICK T — Cinematic iOS Liquid Glass GitHub Profile README
-     ========================================================================= -->
+<div align="center">
 
-<p align="center">
-  <img src="./assets/01-hero-cinema.svg" width="100%" alt="Hirthick T — Spatial Liquid Glass Hero"/>
-</p>
+<img src="assets/hero.svg" alt="Hirthick T — Python Developer, Data Analyst, UI/UX Designer" width="100%"/>
 
-<!-- 🌐 Connect With Me (Animated Liquid Glass Dock) -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/hirthick-t-861a12239/" target="_blank">
-    <img src="./assets/02-social-linkedin.svg" width="265" alt="Connect on LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/hirthick.t?knvt=cXN4NWd6cjQ5aWV5&utm_source=qr" target="_blank">
-    <img src="./assets/02-social-instagram.svg" width="265" alt="Follow @hirthick.t on Instagram"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/HIRTHICKT" target="_blank">
-    <img src="./assets/02-social-github.svg" width="265" alt="GitHub @HIRTHICKT"/>
-  </a>
-</p>
+<br/>
 
-<!-- ✨ Core Spatial Pillars -->
-<p align="center">
-  <img src="./assets/03-cinema-reel-core.svg" width="100%" alt="UI/UX Design, AI/ML, Full-Stack &amp; Web3, Unity &amp; AR/VR"/>
-</p>
+<a href="https://www.linkedin.com/in/hirthick-t-861a12239"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
+<a href="https://github.com/HIRTHICKT"><img src="assets/btn-github.svg" height="48" alt="GitHub"/></a>
 
-<!-- 🧠 Tech Stack: Part I — Languages, Front-End, Back-End & Databases -->
-<p align="center">
-  <img src="./assets/04-tech-stack-top.svg" width="100%" alt="Tech Matrix Part 1: Programming Languages, Front-End, Back-End, Databases"/>
-</p>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<!-- 🧠 Tech Stack: Part II — AI/ML/DL, Web3, Game/AR/VR, Design, VCS, IDEs & Cloud -->
-<p align="center">
-  <img src="./assets/05-tech-stack-bottom.svg" width="100%" alt="Tech Matrix Part 2: AI/ML, Web3, Unity AR/VR, Design, IDEs, Version Control, Hosting"/>
-</p>
+<img src="assets/terminal.svg" alt="about.py" width="100%"/>
 
-<!-- 📊 Live GitHub Telemetry -->
-<p align="center">
-  <img src="./assets/06-telemetry-header.svg" width="100%" alt="Live GitHub Telemetry"/>
-</p>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HIRTHICKT&show_icons=true&bg_color=135,060a14,0b1224,140b24&title_color=67e8f9&icon_color=c084fc&text_color=e2e8f0&border_color=38bdf844&ring_color=22d3ee&border_radius=18" height="175" alt="Hirthick T GitHub Stats"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HIRTHICKT&layout=compact&bg_color=135,060a14,0b1224,140b24&title_color=67e8f9&text_color=e2e8f0&border_color=38bdf844&border_radius=18" height="175" alt="Top Languages"/>
-</p>
+<h3>Tech Stack</h3>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HIRTHICKT&background=135,060a14,0b1224,140b24&border=38bdf844&stroke=1e293b&ring=22d3ee&fire=c084fc&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=67e8f9&sideLabels=94a3b8&dates=64748b&border_radius=18" alt="GitHub Streak Stats"/>
-</p>
+<img src="assets/stack.svg" alt="Tech stack" width="100%"/>
 
-<p align="center">
-  <img src="./assets/06-telemetry-footer.svg" width="100%" alt="Telemetry Synced"/>
-</p>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<!-- 🎬 Cinematic Closing Reel -->
-<p align="center">
-  <img src="./assets/07-outro-cinema.svg" width="100%" alt="Designing experiences. Building intelligence. Shipping products."/>
-</p>
+<h3>Featured Projects</h3>
+
+<table>
+<tr>
+<td><a href="https://github.com/HIRTHICKT/Portfolio"><img src="assets/repo-3.svg" width="320" alt="Portfolio"/></a></td>
+<td><a href="https://github.com/HIRTHICKT/Netflix-Clone-main"><img src="assets/repo-4.svg" width="320" alt="Netflix Clone"/></a></td>
+<td><a href="https://github.com/HIRTHICKT/Reactive-form-angula"><img src="assets/repo-6.svg" width="320" alt="Reactive Form Angular"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/HIRTHICKT/BMI"><img src="assets/repo-1.svg" width="320" alt="BMI"/></a></td>
+<td><a href="https://github.com/HIRTHICKT/cgpa"><img src="assets/repo-2.svg" width="320" alt="CGPA"/></a></td>
+<td><a href="https://github.com/HIRTHICKT/Form-validation"><img src="assets/repo-5.svg" width="320" alt="Form validation"/></a></td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h3>Activity</h3>
+
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=HIRTHICKT&show_icons=true&theme=transparent&title_color=22d3ee&icon_color=a78bfa&text_color=c9d1d9&hide_border=true"/>
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HIRTHICKT&layout=compact&theme=transparent&title_color=22d3ee&text_color=c9d1d9&hide_border=true"/>
+
+<img alt="Streak" src="https://streak-stats.demolab.com?user=HIRTHICKT&theme=transparent&hide_border=true&stroke=a78bfa&ring=22d3ee&fire=f472b6&currStreakLabel=22d3ee&sideLabels=a78bfa&currStreakNum=e6edf3&sideNums=e6edf3&dates=9aa7b8"/>
+
+<br/><br/>
+
+<img src="assets/footer.svg" alt="Designing experiences. Building intelligence." width="100%"/>
+
+</div>
