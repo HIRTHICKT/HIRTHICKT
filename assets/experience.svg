@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img">
+<defs>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+<linearGradient id="spec" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="1.2"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="k3"><rect width="1000" height="440" rx="28"/></clipPath></defs>
+<style>.o1{animation:d1 14s ease-in-out infinite alternate}.o2{animation:d2 17s ease-in-out infinite alternate}@keyframes d1{to{transform:translate(160px,30px)}}@keyframes d2{to{transform:translate(-170px,-20px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.sp{animation:fd 1.6s linear infinite}@keyframes fd{to{stroke-dashoffset:-18}}</style>
+<rect width="1000" height="440" rx="28" fill="#060913"/><g clip-path="url(#k3)"><g filter="url(#blur40)"><circle class="o1" cx="130" cy="90" r="100" fill="#7c3aed" opacity=".5"/><circle class="o2" cx="880" cy="200" r="110" fill="#0891b2" opacity=".45"/></g>
+<line class="sp" x1="30" y1="20" x2="30" y2="385" stroke="url(#ink)" stroke-width="2" stroke-dasharray="8 10" opacity=".6"/><rect x="60" y="10" width="930" height="112" rx="26" fill="url(#glass)"/><rect x="60.8" y="10.8" width="928.4" height="110.4" rx="25.5" fill="none" stroke="url(#rim)" stroke-width="1.3"/><path d="M86 11 H964 Q989 11 989 36 V50 Q525.0 70 61 50 V36 Q61 11 86 11Z" fill="url(#spec)" opacity=".4"/>
+<circle cx="30" cy="66" r="9" fill="#a78bfa"><animate attributeName="opacity" values="1;.4;1" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="30" cy="66" r="15" fill="none" stroke="#a78bfa" opacity=".4"/>
+<path d="M39 66 H60" stroke="#a78bfa" opacity=".6"/>
+<text x="90" y="50" font-size="21" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Media Resonance LLP</text>
+<text x="90" y="74" font-size="14.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#a78bfa">UI/UX Designer &amp; 3D Modeler</text>
+<text x="960" y="50" text-anchor="end" font-size="13.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">Nov 2025 - May 2026</text>
+<text x="90" y="102" font-size="14.5" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#b6c0cd">Ran user research and usability tests; worked with developers on requirements and feasibility.</text>
+<rect x="60" y="140" width="930" height="112" rx="26" fill="url(#glass)"/><rect x="60.8" y="140.8" width="928.4" height="110.4" rx="25.5" fill="none" stroke="url(#rim)" stroke-width="1.3"/><path d="M86 141 H964 Q989 141 989 166 V180 Q525.0 200 61 180 V166 Q61 141 86 141Z" fill="url(#spec)" opacity=".4"/>
+<circle cx="30" cy="196" r="9" fill="#22d3ee"><animate attributeName="opacity" values="1;.4;1" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="30" cy="196" r="15" fill="none" stroke="#22d3ee" opacity=".4"/>
+<path d="M39 196 H60" stroke="#22d3ee" opacity=".6"/>
+<text x="90" y="180" font-size="21" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Coempt Eduteck</text>
+<text x="90" y="204" font-size="14.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#22d3ee">Tech Support Engineer</text>
+<text x="960" y="180" text-anchor="end" font-size="13.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">Aug 2025 - Sep 2025</text>
+<text x="90" y="232" font-size="14.5" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#b6c0cd">Queried and maintained MySQL databases for reporting; documented recurring issues in a knowledge base.</text>
+<rect x="60" y="270" width="930" height="112" rx="26" fill="url(#glass)"/><rect x="60.8" y="270.8" width="928.4" height="110.4" rx="25.5" fill="none" stroke="url(#rim)" stroke-width="1.3"/><path d="M86 271 H964 Q989 271 989 296 V310 Q525.0 330 61 310 V296 Q61 271 86 271Z" fill="url(#spec)" opacity=".4"/>
+<circle cx="30" cy="326" r="9" fill="#f472b6"><animate attributeName="opacity" values="1;.4;1" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="30" cy="326" r="15" fill="none" stroke="#f472b6" opacity=".4"/>
+<path d="M39 326 H60" stroke="#f472b6" opacity=".6"/>
+<text x="90" y="310" font-size="21" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Oracle</text>
+<text x="90" y="334" font-size="14.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#f472b6">Oracle Database Internship</text>
+<text x="960" y="310" text-anchor="end" font-size="13.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">16 weeks</text>
+<text x="90" y="362" font-size="14.5" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#b6c0cd">Used Oracle SQL and PL/SQL for querying and scripting; designed and optimized relational schemas.</text>
+
+<text x="60" y="425" font-size="13.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#6e7b8f">also: UI/UX Design internship, Internshala (6 weeks)  |  3D Development internship, Exio Entertainments</text></g>
+</svg>

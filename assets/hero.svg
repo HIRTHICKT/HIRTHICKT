@@ -89,19 +89,19 @@
  <g class="in" style="animation-delay:2s">
   <text x="104" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#22d3ee">&gt;</text>
   <clipPath id="c0"><rect x="130" y="262" height="44" width="0"><animate attributeName="width" values="0;330;330;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="130" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3" clip-path="url(#c0)">Python Developer</text>
-<rect x="130" y="270" width="3" height="30" rx="1.5" fill="#22d3ee" opacity="0"><animate attributeName="x" values="130;399;399;130;130" keyTimes="0;.12;.31;.33;1" dur="12s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect>
+<text x="130" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3" clip-path="url(#c0)">Data Scientist</text>
+<rect x="130" y="270" width="3" height="30" rx="1.5" fill="#22d3ee" opacity="0"><animate attributeName="x" values="130;365;365;130;130" keyTimes="0;.12;.31;.33;1" dur="12s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect>
 <clipPath id="c1"><rect x="130" y="262" height="44" width="0"><animate attributeName="width" values="0;330;330;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
-<text x="130" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3" clip-path="url(#c1)">Data Analyst</text>
-<rect x="130" y="270" width="3" height="30" rx="1.5" fill="#22d3ee" opacity="0"><animate attributeName="x" values="130;332;332;130;130" keyTimes="0;.12;.31;.33;1" dur="12s" begin="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect>
+<text x="130" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3" clip-path="url(#c1)">ML &amp; Deep Learning</text>
+<rect x="130" y="270" width="3" height="30" rx="1.5" fill="#22d3ee" opacity="0"><animate attributeName="x" values="130;432;432;130;130" keyTimes="0;.12;.31;.33;1" dur="12s" begin="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect>
 <clipPath id="c2"><rect x="130" y="262" height="44" width="0"><animate attributeName="width" values="0;330;330;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
-<text x="130" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3" clip-path="url(#c2)">UI/UX Designer</text>
-<rect x="130" y="270" width="3" height="30" rx="1.5" fill="#22d3ee" opacity="0"><animate attributeName="x" values="130;365;365;130;130" keyTimes="0;.12;.31;.33;1" dur="12s" begin="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect>
+<text x="130" y="296" font-size="28" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3" clip-path="url(#c2)">SQL &amp; Dashboards</text>
+<rect x="130" y="270" width="3" height="30" rx="1.5" fill="#22d3ee" opacity="0"><animate attributeName="x" values="130;399;399;130;130" keyTimes="0;.12;.31;.33;1" dur="12s" begin="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.12;.31;.33;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect>
 
  </g>
  <g class="in" style="animation-delay:2.6s">
-  <text x="130" y="352" font-size="15" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">turning data into stories and ideas into interfaces</text>
-  <text x="130" y="382" font-size="15" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#6e7b8f">Chennai, India</text>
+  <text x="130" y="352" font-size="15" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">turning data into actionable, data-driven insights</text>
+  <text x="130" y="382" font-size="15" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#6e7b8f">Entry-level  ·  Tamil Nadu, India</text>
  </g>
  </g>
 </g>

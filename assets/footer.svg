@@ -20,6 +20,6 @@
 <g class="w1"><path d="M0 130 Q125 108 250 130 TQ375 152 500 130 TQ625 108 750 130 TQ875 152 1000 130 TQ1125 108 1250 130 TQ1375 152 1500 130 TQ1625 108 1750 130 TQ1875 152 2000 130  V200 H0Z" fill="#a78bfa" opacity=".16"/></g>
 <g class="w2"><path d="M0 150 Q125 168 250 150 TQ375 132 500 150 TQ625 168 750 150 TQ875 132 1000 150 TQ1125 168 1250 150 TQ1375 132 1500 150 TQ1625 168 1750 150 TQ1875 132 2000 150  V200 H0Z" fill="#22d3ee" opacity=".16"/></g>
 <g class="w3"><path d="M0 168 Q125 154 250 168 TQ375 182 500 168 TQ625 154 750 168 TQ875 182 1000 168 TQ1125 154 1250 168 TQ1375 182 1500 168 TQ1625 154 1750 168 TQ1875 182 2000 168  V200 H0Z" fill="#f472b6" opacity=".16"/></g>
-<text x="500" y="88" text-anchor="middle" font-size="26" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="url(#ink)" filter="url(#glow)">Designing experiences. Building intelligence.</text>
+<text x="500" y="88" text-anchor="middle" font-size="26" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="url(#ink)" filter="url(#glow)">Turning data into actionable insights.</text>
 <text x="500" y="122" text-anchor="middle" font-size="16" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">while True: learn() &#8594; build() &#8594; ship()</text></g>
 </svg>

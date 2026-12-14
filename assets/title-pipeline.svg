@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="50" viewBox="0 0 198 50" role="img">
+<defs>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+<linearGradient id="spec" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="1.2"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>.bk{animation:bk 1s steps(1) infinite}@keyframes bk{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="3" y="3" width="192" height="44" rx="22" fill="url(#glass)"/><rect x="3.8" y="3.8" width="190.4" height="42.4" rx="21.5" fill="none" stroke="url(#rim)" stroke-width="1.3"/><path d="M25 4 H173 Q194 4 194 25 V39 Q99.0 59 4 39 V25 Q4 4 25 4Z" fill="url(#spec)" opacity=".4"/><text x="26" y="31" font-size="16" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#22d3ee">$</text>
+<text x="46" y="31" font-size="16" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#e6edf3">./how-i-work</text><rect class="bk" x="164" y="17" width="8" height="16" fill="#a78bfa"/>
+</svg>

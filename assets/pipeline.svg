@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img">
+<defs>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+<linearGradient id="spec" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="1.2"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="k1"><rect width="1000" height="270" rx="28"/></clipPath></defs>
+<style>.o1{animation:d1 14s ease-in-out infinite alternate}.o2{animation:d2 17s ease-in-out infinite alternate}@keyframes d1{to{transform:translate(160px,30px)}}@keyframes d2{to{transform:translate(-170px,-20px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.fl{animation:fd 1.4s linear infinite}@keyframes fd{to{stroke-dashoffset:-22}}</style>
+<rect width="1000" height="270" rx="28" fill="#060913"/><g clip-path="url(#k1)"><g filter="url(#blur40)"><circle class="o1" cx="130" cy="90" r="100" fill="#7c3aed" opacity=".5"/><circle class="o2" cx="880" cy="200" r="110" fill="#0891b2" opacity=".45"/></g>
+<rect x="110" y="119" width="780" height="12" rx="6" fill="#fff" opacity=".06"/>
+<line class="fl" x1="110" y1="125" x2="890" y2="125" stroke="url(#ink)" stroke-width="2.5" stroke-dasharray="10 12" opacity=".7"/>
+<circle cx="110" cy="125" r="44" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="r" values="44;64" dur="2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="110" cy="125" r="42" fill="#0b1224" opacity=".7"/><circle cx="110" cy="125" r="42" fill="url(#glass)"/><circle cx="110" cy="125" r="41.2" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<path d="M80 108 Q110 90 140 108 Q110 100 80 108Z" fill="#fff" opacity=".22"/>
+<text x="110" y="132" text-anchor="middle" font-size="20" font-weight="700" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#22d3ee">01</text>
+<text x="110" y="206" text-anchor="middle" font-size="17" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Collect</text>
+<text x="110" y="228" text-anchor="middle" font-size="12.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">SQL · ETL</text>
+<circle cx="305" cy="125" r="44" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="r" values="44;64" dur="2s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="305" cy="125" r="42" fill="#0b1224" opacity=".7"/><circle cx="305" cy="125" r="42" fill="url(#glass)"/><circle cx="305" cy="125" r="41.2" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<path d="M275 108 Q305 90 335 108 Q305 100 275 108Z" fill="#fff" opacity=".22"/>
+<text x="305" y="132" text-anchor="middle" font-size="20" font-weight="700" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#34d399">02</text>
+<text x="305" y="206" text-anchor="middle" font-size="17" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Clean</text>
+<text x="305" y="228" text-anchor="middle" font-size="12.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">Data cleaning</text>
+<circle cx="500" cy="125" r="44" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="r" values="44;64" dur="2s" begin="3.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="125" r="42" fill="#0b1224" opacity=".7"/><circle cx="500" cy="125" r="42" fill="url(#glass)"/><circle cx="500" cy="125" r="41.2" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<path d="M470 108 Q500 90 530 108 Q500 100 470 108Z" fill="#fff" opacity=".22"/>
+<text x="500" y="132" text-anchor="middle" font-size="20" font-weight="700" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#a78bfa">03</text>
+<text x="500" y="206" text-anchor="middle" font-size="17" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Explore</text>
+<text x="500" y="228" text-anchor="middle" font-size="12.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">EDA · statistics</text>
+<circle cx="695" cy="125" r="44" fill="none" stroke="#f472b6" stroke-width="2" opacity="0"><animate attributeName="r" values="44;64" dur="2s" begin="4.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" begin="4.5s" repeatCount="indefinite"/></circle>
+<circle cx="695" cy="125" r="42" fill="#0b1224" opacity=".7"/><circle cx="695" cy="125" r="42" fill="url(#glass)"/><circle cx="695" cy="125" r="41.2" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<path d="M665 108 Q695 90 725 108 Q695 100 665 108Z" fill="#fff" opacity=".22"/>
+<text x="695" y="132" text-anchor="middle" font-size="20" font-weight="700" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#f472b6">04</text>
+<text x="695" y="206" text-anchor="middle" font-size="17" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Model</text>
+<text x="695" y="228" text-anchor="middle" font-size="12.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">Features · ML · DL</text>
+<circle cx="890" cy="125" r="44" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="r" values="44;64" dur="2s" begin="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" begin="6.0s" repeatCount="indefinite"/></circle>
+<circle cx="890" cy="125" r="42" fill="#0b1224" opacity=".7"/><circle cx="890" cy="125" r="42" fill="url(#glass)"/><circle cx="890" cy="125" r="41.2" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<path d="M860 108 Q890 90 920 108 Q890 100 860 108Z" fill="#fff" opacity=".22"/>
+<text x="890" y="132" text-anchor="middle" font-size="20" font-weight="700" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#22d3ee">05</text>
+<text x="890" y="206" text-anchor="middle" font-size="17" font-weight="700" font-family="-apple-system,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" fill="#f0f6fc">Deliver</text>
+<text x="890" y="228" text-anchor="middle" font-size="12.5" font-family="'SF Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" fill="#9aa7b8">Power BI · Tableau</text>
+<circle r="6" fill="#fff" filter="url(#glow)"><animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M110 125 H890"/></circle><circle r="14" fill="#22d3ee" opacity=".25" filter="url(#blur2)"><animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M110 125 H890"/></circle><circle r="6" fill="#fff" filter="url(#glow)"><animateMotion dur="6s" begin="2s" repeatCount="indefinite" path="M110 125 H890"/></circle><circle r="14" fill="#22d3ee" opacity=".25" filter="url(#blur2)"><animateMotion dur="6s" begin="2s" repeatCount="indefinite" path="M110 125 H890"/></circle><circle r="6" fill="#fff" filter="url(#glow)"><animateMotion dur="6s" begin="4s" repeatCount="indefinite" path="M110 125 H890"/></circle><circle r="14" fill="#22d3ee" opacity=".25" filter="url(#blur2)"><animateMotion dur="6s" begin="4s" repeatCount="indefinite" path="M110 125 H890"/></circle></g>
+</svg>
