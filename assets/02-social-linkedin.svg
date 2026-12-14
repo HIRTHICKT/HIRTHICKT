@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 74" width="280" height="74" fill="none">
+  
+  <defs>
+    <!-- Canvas background & ambient depth -->
+    <linearGradient id="soc_linkedin_bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03050c"/>
+      <stop offset="48%" stop-color="#070b18"/>
+      <stop offset="100%" stop-color="#090717"/>
+    </linearGradient>
+
+    <radialGradient id="soc_linkedin_vignette" cx="50%" cy="45%" r="72%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#010206" stop-opacity="0.72"/>
+    </radialGradient>
+
+    <!-- Full-canvas userSpaceOnUse blur for authentic backdrop refraction -->
+    <filter id="soc_linkedin_auroraBlur" filterUnits="userSpaceOnUse" x="-140" y="-140" width="560" height="354">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+
+    <filter id="soc_linkedin_frostBlur" filterUnits="userSpaceOnUse" x="-140" y="-140" width="560" height="354">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+
+    <filter id="soc_linkedin_softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="soc_linkedin_cardShadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
+
+    <!-- Liquid Glass surface tints & Fresnel chromatic rims -->
+    <linearGradient id="soc_linkedin_glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.115"/>
+      <stop offset="32%" stop-color="#93c5fd" stop-opacity="0.045"/>
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.085"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_glassDarkTint" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0.66"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_fresnelRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.64"/>
+      <stop offset="22%" stop-color="#67e8f9" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="78%" stop-color="#a78bfa" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f0abfc" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_innerBevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_meniscus" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#e0f2fe" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.19"/>
+      <stop offset="58%" stop-color="#f5d0fe" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_pillRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#67e8f9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_pillBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#090f21" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="40%" stop-color="#bae6fd"/>
+      <stop offset="72%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+
+    <linearGradient id="soc_linkedin_flareCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#c084fc" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle spatial telemetry grid -->
+    <pattern id="soc_linkedin_grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.045" stroke-width="0.8"/>
+    </pattern>
+
+    <radialGradient id="soc_linkedin_gridMaskGrad" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="soc_linkedin_gridMask">
+      <rect x="0" y="0" width="280" height="74" fill="url(#soc_linkedin_gridMaskGrad)"/>
+    </mask>
+
+    <!-- Outer rounded monolith shell clip -->
+    <clipPath id="soc_linkedin_shellClip">
+      <rect x="1" y="1" width="278" height="72" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <defs>
+    <g id="soc_linkedin_aurora">
+  <ellipse cx="55.0" cy="37.0" rx="88.0" ry="42.0" fill="#0A66C2" fill-opacity="0.72">
+    <animate attributeName="cx" values="55.0;83.0;38.2;55.0" dur="8.5s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="37.0;47.0;30.0;37.0" dur="10.0s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="rx" values="88.0;100.3;79.2;88.0" dur="7.8s" begin="0.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="225.0" cy="42.0" rx="82.0" ry="40.0" fill="#38bdf8" fill-opacity="0.48">
+    <animate attributeName="cx" values="225.0;201.0;239.4;225.0" dur="10.2s" begin="1.0s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="42.0;32.0;49.0;42.0" dur="12.0s" begin="1.0s" repeatCount="indefinite"/>
+    <animate attributeName="rx" values="82.0;93.5;73.8;82.0" dur="9.4s" begin="1.0s" repeatCount="indefinite"/>
+  </ellipse>
+</g>
+  </defs>
+  <rect x="2" y="2" width="276" height="70" rx="22" fill="#040711"/>
+  
+  <g id="soc_linkedin_pill">
+    
+    <defs>
+      <clipPath id="soc_linkedin_pill_clip">
+        <rect x="2" y="2" width="276" height="70" rx="22"/>
+      </clipPath>
+    </defs>
+
+    <!-- Soft spatial ambient drop shadow -->
+    <rect x="2" y="2" width="276" height="70" rx="22" fill="#02040a" fill-opacity="0.35" filter="url(#soc_linkedin_cardShadow)"/>
+
+    <!-- Clipped Liquid Glass optical stack -->
+    <g clip-path="url(#soc_linkedin_pill_clip)">
+      <!-- Live frosted refraction of drifting aurora behind the glass -->
+      <g filter="url(#soc_linkedin_frostBlur)" opacity="0.9">
+        <use href="#soc_linkedin_aurora"/>
+      </g>
+      <!-- Smoked translucent glass tint -->
+      <rect x="2" y="2" width="276" height="70" fill="url(#soc_linkedin_glassDarkTint)"/>
+      <rect x="2" y="2" width="276" height="70" fill="url(#soc_linkedin_glassFill)"/>
+      <!-- Curved top glass meniscus highlight -->
+      <ellipse cx="140.0" cy="8.0" rx="127.0" ry="26" fill="url(#soc_linkedin_meniscus)" opacity="0.65"/>
+
+      <!-- Travelling specular glass sheen -->
+      <g transform="translate(2, 2)">
+        <rect x="-190.0" y="-20" width="130.0" height="110" fill="url(#soc_linkedin_sheenGrad)" transform="skewX(-22)">
+          <animate attributeName="x" values="-190.0;356.0;356.0" keyTimes="0;0.34;1" dur="6.0s" begin="0.0s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Card interior content -->
+      
+      <!-- Icon Frosted Well -->
+      <rect x="16" y="15" width="44" height="44" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <g transform="translate(27, 26)"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5" fill="#0ea5e9" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.2"/><circle cx="7" cy="7" r="1.25" fill="#e0f2fe"/><rect x="5.9" y="9.4" width="2.2" height="6.8" rx="0.8" fill="#e0f2fe"/><path d="M10.2 9.4h2.1v1c.5-.7 1.3-1.2 2.4-1.2 1.8 0 2.9 1.1 2.9 3.2v3.8h-2.2v-3.4c0-1-.4-1.7-1.4-1.7-.9 0-1.6.6-1.6 1.7v3.4h-2.2V9.4Z" fill="#e0f2fe"/></g>
+
+      <text x="74" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" letter-spacing="0.2">LinkedIn</text>
+      <text x="74" y="51" font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="10.2" fill="#94a3b8" letter-spacing="0.3">in/hirthick-t</text>
+
+      <!-- Animated optical arrow indicator -->
+      <g transform="translate(248, 37)">
+        <path d="M-4,-5 L2,0 L-4,5" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="translate" values="0,0;4,0;0,0" dur="2.2s" begin="0.0s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    
+    </g>
+
+    <!-- Inner glass thickness bevel -->
+    <rect x="3" y="3" width="274" height="68" rx="21.0" fill="none" stroke="url(#soc_linkedin_innerBevel)" stroke-width="1"/>
+    <!-- Outer Fresnel chromatic specular rim -->
+    <rect x="2" y="2" width="276" height="70" rx="22" fill="none" stroke="url(#soc_linkedin_fresnelRim)" stroke-width="1.2"/>
+
+    <!-- Top-left corner caustic glint -->
+    <circle cx="16.0" cy="3.2" r="1.4" fill="#ffffff" opacity="0.8">
+      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.8s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="20.0" y1="2.6" x2="79.3" y2="2.6" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+</svg>
